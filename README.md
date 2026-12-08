@@ -25,7 +25,7 @@
   * *Quake II Mission Pack: Ground Zero* (`rogue`)
 * **Пользовательские моды и карты для 3.20 / 3.21** — динамический EAX работает на уровне клиента и автоматически подстраивается под любую пользовательскую карту без изменения её исходников.
 
-* ![Quake II EAX 3.0]<img width="355" height="183" alt="quake2_eax3" src="https://github.com/user-attachments/assets/c96bdad9-0972-44f7-94a3-a0d455ac1ebe" />
+<img width="355" height="183" alt="quake2_eax3" src="https://github.com/user-attachments/assets/c96bdad9-0972-44f7-94a3-a0d455ac1ebe" />
 
 
 ### Исходный код и сорс-порты (для интеграции `win32/snd_win.c`)
